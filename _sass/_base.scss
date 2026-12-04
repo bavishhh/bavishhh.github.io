@@ -282,17 +282,22 @@ ul.task-list input[type="checkbox"] {
 }
 
 .navbar.navbar-light {
-  // Keep the menu centered independently of the title on inner pages.
+  padding-right: 15px;
+  padding-left: 15px;
+
   > .container {
-    flex-direction: column;
+    max-width: 750px;
+    padding-right: 0;
+    padding-left: 0;
   }
 
-  .navbar-collapse {
-    width: 100%;
+  .navbar-nav > .nav-item:last-child > .nav-link {
+    padding-right: 0;
   }
 
-  .navbar-toggler {
-    margin-right: auto;
+  .nav-link,
+  .dropdown-item {
+    font-family: "Inter", -apple-system, Helvetica, Arial, sans-serif;
   }
 
   a {
@@ -309,7 +314,9 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-nav .nav-item .nav-link {
     color: var(--global-text-color-light);
-    font-size: 0.875rem;
+    font-size: 0.9rem;
+    position: relative;
+    display: inline-block;
     padding-right: 0.5rem;
     padding-left: 0.5rem;
 
@@ -324,9 +331,21 @@ ul.task-list input[type="checkbox"] {
     font-weight: 500;
     color: var(--global-theme-color);
 
+    &::before {
+      content: "";
+      position: absolute;
+      right: 0.5rem;
+      bottom: 0;
+      left: 0.5rem;
+      height: 2px;
+      background-color: $blue-color;
+      transform-origin: center;
+      animation: navbar-underline-in 150ms ease-in both;
+    }
+
     &:hover {
       color: var(--global-theme-color);
-      text-decoration: underline;
+      text-decoration: none;
     }
   }
 
@@ -365,6 +384,21 @@ ul.task-list input[type="checkbox"] {
         }
       }
     }
+  }
+}
+
+.navbar.navbar-light .navbar-nav > .nav-item:last-child.active > .nav-link::before {
+  right: 0;
+}
+
+@keyframes navbar-underline-in {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar.navbar-light .navbar-nav .nav-item.active > .nav-link::before {
+    animation: none;
   }
 }
 
@@ -940,7 +974,7 @@ html.transition *:after {
     margin-bottom: 2.5rem;
 
     .post-title {
-      font-weight: 700;
+      font-weight: 500;
     }
   }
 
