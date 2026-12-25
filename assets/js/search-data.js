@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-laplacian-representations-in-rl-part-1",
+        },{id: "post-credit-assignment-in-llm-post-training",
+      
+        title: "Credit Assignment in LLM Post-Training",
+      
+      description: "",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/credit-assignment/";
+        
+      },
+    },{id: "post-laplacian-representations-in-rl-part-1",
       
         title: "Laplacian Representations in RL (Part 1)",
       
