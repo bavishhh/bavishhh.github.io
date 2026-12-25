@@ -4,7 +4,7 @@ title: Laplacian Representations in RL (Part 1)
 date: 2026-12-19 
 tags: rl
 categories: notes
-giscus_comments: false
+giscus_comments: true
 related_posts: false
 ---
 
