@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-credit-assignment-in-llm-post-training",
+        },{id: "post-the-fundamental-ingredients-of-reinforcement-learning",
+      
+        title: "The Fundamental Ingredients of Reinforcement Learning",
+      
+      description: "",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/fundamental-rl/";
+        
+      },
+    },{id: "post-credit-assignment-in-llm-post-training",
       
         title: "Credit Assignment in LLM Post-Training",
       
