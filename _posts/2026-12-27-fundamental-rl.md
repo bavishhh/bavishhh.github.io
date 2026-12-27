@@ -91,12 +91,9 @@ Rather than directly optimizing expected rewards, we can also formulate sequenti
 
 # Takeaways
 
-The computational approaches to intelligent decision making can roughly be classified into ones that:
-
+The computational approaches to intelligent decision making can roughly be classified into ones that
 * **Compute solutions:** derive decisions using knowledge of the problem, such as heuristic search, dynamic programming, planning, optimal control
-  
 * **Discover solutions:** find desirable behaviours through trial and error, such as evolutionary algorithms, black-box optimization
-  
 * **Learn solutions:** acquire reusable knowledge from examples, such as supervised learning.
 
 RL combines all three in some form. In my opinion, TD learning and policy gradients are the most important contributions (or takeaways) from RL to the science of intelligence. 
